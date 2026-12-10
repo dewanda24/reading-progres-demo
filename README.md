@@ -1,16 +1,33 @@
-# React + Vite
+# Reading Progress Demo
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Demo aplikasi web pelacakan progres membaca (*Reading Progress*) untuk **siswa** dan **guru**, dibangun menggunakan **React**, **React Router**, dan **Vite**.
 
-Currently, two official plugins are available:
+- **Live Demo:** https://reading-progres-demo.vercel.app
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Fitur Utama
 
-## React Compiler
+- **Halaman Siswa (`/`):** Antarmuka bagi siswa untuk mencatat dan memantau progres aktivitas membaca.
+- **Halaman Guru (`/guru`):** Tampilan bagi guru untuk meninjau perkembangan membaca siswa.
 
-The React Compiler is not enabled on this template. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Tech Stack
 
-## Expanding the ESLint configuration
+- **Frontend:** React + JavaScript + Vite
+- **Routing & Ikon:** React Router DOM, Lucide React
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Memulai Secara Lokal
+
+```bash
+npm install
+npm run dev
+```
+
+Buka URL lokal yang ditampilkan Vite di terminal.
+
+## Skrip Tersedia
+
+| Perintah | Deskripsi |
+| :--- | :--- |
+| `npm run dev` | Menjalankan server pengembangan Vite |
+| `npm run build` | Build produksi |
+| `npm run preview` | Pratinjau hasil build produksi |
+| `npm run lint` | Pemeriksaan kode dengan ESLint |
